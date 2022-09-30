@@ -1,16 +1,22 @@
 * Here are some of the programming languages that we've diccussed:
--Lua
--HTML
--CSS
--Python
--C/C++
--Java
--Julia
--SOL
--Fortran
--Javascript
--Cuba
--C#
--Bash
--zsh
--R
+
+- Complied (performence) programming
+-   C/C++
+-   Java
+-   Fortran
+-   Cuba
+ -   C#
+- Interpreted (scripting) programming
+  - Lua
+  - Python
+  - Julia
+  - bash
+  - zsh
+  - R
+- Database Languages
+  - SOL
+- Web design Languages
+  - Markdown
+  - HTML
+  - CSS
+  - Javascript
